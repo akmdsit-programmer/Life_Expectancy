@@ -105,3 +105,16 @@ curl -X POST http://127.0.0.1:8000/predict \
   "prediction": 84.29647813321405
 }
 ```
+
+
+## Docker
+
+Build and run:
+
+```bash
+docker compose up -d --build
+```
+
+API documentation:
+
+http://127.0.0.1:8000/docs

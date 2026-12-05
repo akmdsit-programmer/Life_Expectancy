@@ -1,0 +1,15 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.git/
+.idea/
+.vscode/
+mlruns/
+.ipynb_checkpoints/
+.pytest_cache/
+tests/
+notebooks/
+*.log
+.DS_Store
+Thumbs.db
